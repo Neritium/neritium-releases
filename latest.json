@@ -1,37 +1,37 @@
 {
-  "version": "1.2.11",
-  "pub_date": "2026-11-29T21:09:02.677Z",
-  "notes": "Neritium 1.2.11\n\nfeat(activity): Discord embedded activity; neutral dark theme\n\nChecksums: https://github.com/Neritium/neritium-releases/releases/download/v1.2.11/SHA256SUMS.txt",
+  "version": "1.2.12",
+  "pub_date": "2026-11-29T21:37:01.733Z",
+  "notes": "Neritium 1.2.12\n\nfix(updater): wait for process creation before quitting\n\nChecksums: https://github.com/Neritium/neritium-releases/releases/download/v1.2.12/SHA256SUMS.txt",
   "assets": {
     "macos-arm64": {
-      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.11/Neritium-1.2.11-arm64.dmg",
-      "sha256": "16366a0f1ef2f6e29f38f377c54eb2c6c6de32b0811eb6ac4193064e0894d498",
-      "size": 188107717
+      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.12/Neritium-1.2.12-arm64.dmg",
+      "sha256": "fe19d72dd3959ad1b46eb63c97ccf9f7ccfaf1b973c58f74d9d1928eaacf1cf8",
+      "size": 188092864
     },
     "android": {
-      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.11/Neritium-1.2.11.apk",
-      "sha256": "141979596706db1a10bc0560695df4dbcd446bbe8be51a49017a27b9cdad9b1d",
-      "size": 8130859
+      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.12/Neritium-1.2.12.apk",
+      "sha256": "ec30fc0d54b006c19c406991006d193d3ce73d041bd23ec62ac37d49ada0cebc",
+      "size": 8131847
     },
     "linux-x64": {
-      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.11/Neritium-1.2.11.AppImage",
-      "sha256": "891dd5551ff8d23e08dd0635f026b42df9c4156dae24b758c617c3f46cbb1508",
-      "size": 186915891
+      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.12/Neritium-1.2.12.AppImage",
+      "sha256": "96b43f66f927b372bc4033a71642fac120e8a0e6b2d54c23e92ca4d95bb81edf",
+      "size": 186911806
     },
     "linux-x64-deb": {
-      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.11/Neritium-1.2.11.deb",
-      "sha256": "d195ee8073d003b24f65bc7c03656163f7b057f482ac5bfc629c15d51ae6670c",
-      "size": 140436060
+      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.12/Neritium-1.2.12.deb",
+      "sha256": "52480ce4bd4b93835c50326874f4ce55ffda98eeaf20c2b0e43d8306ee60547e",
+      "size": 140441792
     },
     "macos-x64": {
-      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.11/Neritium-1.2.11.dmg",
-      "sha256": "d5a2b6efd7d5d4db2f25b05795f64b311fdd274146c64f095797d50265d60dc0",
-      "size": 192000087
+      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.12/Neritium-1.2.12.dmg",
+      "sha256": "91a41efc5e5342db8b449f457b52d1e393c976d881350ae420757a803e9a5a89",
+      "size": 191987720
     },
     "windows-x64": {
-      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.11/Neritium-Setup-1.2.11.exe",
-      "sha256": "2502acec2273cc34a671de9b7dae5efed0f5a1c3b41155dfb22ba238951e6d6c",
-      "size": 154656373
+      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.12/Neritium-Setup-1.2.12.exe",
+      "sha256": "4dec4513dba695e92ee572aa9de11ebd7f81d776e1a761720a184cb0b4babf51",
+      "size": 154662784
     }
   }
 }
