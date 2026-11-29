@@ -1,37 +1,37 @@
 {
-  "version": "1.2.7",
-  "pub_date": "2026-11-29T15:26:16.858Z",
-  "notes": "Neritium 1.2.7\n\nchore: bump version to 1.2.7\n\nChecksums: https://github.com/Neritium/neritium-releases/releases/download/v1.2.7/SHA256SUMS.txt",
+  "version": "1.2.8",
+  "pub_date": "2026-11-29T16:52:55.910Z",
+  "notes": "Neritium 1.2.8\n\nchore: bump version to 1.2.8 (ships lyrics provider-set v5)\n\nChecksums: https://github.com/Neritium/neritium-releases/releases/download/v1.2.8/SHA256SUMS.txt",
   "assets": {
     "macos-arm64": {
-      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.7/Neritium-1.2.7-arm64.dmg",
-      "sha256": "cb7ffc9dc316395b22f94ca75685ae02f383782fd340d3bde7d0763927b09a71",
-      "size": 188091707
+      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.8/Neritium-1.2.8-arm64.dmg",
+      "sha256": "c4c300f860217528dc4044a57d19d53fa6d8677830de85d16373ff17616de563",
+      "size": 188092186
     },
     "android": {
-      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.7/Neritium-1.2.7.apk",
-      "sha256": "3414482589c1e8779399fbcd0315383a94d6874c1337e28014913b04c2944a35",
-      "size": 8121615
+      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.8/Neritium-1.2.8.apk",
+      "sha256": "a8d34c9b85b3465fbf246b8f76bf7a926af3c1068751f15f817d1d03d368ddb5",
+      "size": 8128175
     },
     "linux-x64": {
-      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.7/Neritium-1.2.7.AppImage",
-      "sha256": "a36d42e93f5b6c19fd4f1a481291d35ad38a256d644de9c996afdaeb548c8a74",
-      "size": 186903271
+      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.8/Neritium-1.2.8.AppImage",
+      "sha256": "7cd59d69bf568d6541e120cceeab79ef7e1f311a5854294d35e81bc331cf3f9e",
+      "size": 186911659
     },
     "linux-x64-deb": {
-      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.7/Neritium-1.2.7.deb",
-      "sha256": "17a03888cb1810feb7d65e54c59fec68bbba2e4ef0716a42e573994805df91d0",
-      "size": 140442660
+      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.8/Neritium-1.2.8.deb",
+      "sha256": "448f4669a2eb494af819591fd0ac1947ab2ba3d0e037fa846675e2ff4316450b",
+      "size": 140650200
     },
     "macos-x64": {
-      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.7/Neritium-1.2.7.dmg",
-      "sha256": "5dddb8b888b279739814fa1c1dfda948d0e1bcd4beab46f9a9462287e3b2cc16",
-      "size": 191977187
+      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.8/Neritium-1.2.8.dmg",
+      "sha256": "938fbfb8a6c0e1346559696a4f43799c552a19d30351c12f9fca1d63ad1bcaf9",
+      "size": 191994423
     },
     "windows-x64": {
-      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.7/Neritium-Setup-1.2.7.exe",
-      "sha256": "365ec3e20c8a57c1f8d8698c77549aecf0470ce92fac7eddba9c21edbc188fb2",
-      "size": 154652693
+      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.8/Neritium-Setup-1.2.8.exe",
+      "sha256": "8724b2a57abf90b70e8b5057bfb87f146773e78cb39df25d781a1e583bc33a81",
+      "size": 154661981
     }
   }
 }
