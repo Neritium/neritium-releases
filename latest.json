@@ -1,37 +1,27 @@
 {
-  "version": "1.2.13",
-  "pub_date": "2026-11-29T21:46:29.027Z",
-  "notes": "Neritium 1.2.13\n\nfix(i18n): add missing settings.notifications.* strings\n\nChecksums: https://github.com/Neritium/neritium-releases/releases/download/v1.2.13/SHA256SUMS.txt",
+  "version": "1.2.15",
+  "pub_date": "2026-11-30T14:34:30.929Z",
+  "notes": "Neritium 1.2.15\n\n## Changes\n\n- ci(release): decouple the update-manifest publish from the starving macOS runners\n- ci(release): find the notes anchor even when a version bump was folded into a feature commit\n- ci: mirror the manifest pointer to the legacy releases repo\n- ci: merge the release guard into the prepare job's existing condition (duplicate if key)\n- ci(release): publish from the build mirror only\n- fix(player): real fullscreen on Windows, radio survives YouTube's soft throttle\n- feat(access): client-side region/VPN gate with self-removal\n- feat(api): block Russia/Belarus and VPN exit networks at the edge\n- fix(i18n): add missing settings.notifications.* strings\n- fix(updater): wait for process creation before quitting\n- feat(activity): Discord embedded activity; neutral dark theme\n- ci: full history checkout so release notes can span versions\n- fix: repair package.json escape corruption from the version bump\n- feat(announcements): /announce broadcasts into the app; discord invite button\n- feat(release): full change list in release notes; updater always relaunches\n- feat(bot): single /announce command, all others removed\n- feat(lyrics): lrclib word-level sync from its lyricsfile\n- feat(notifications): in-app notification system with sound\n- revert(ui): restore pre-warm-palette themes; dark retinted violet instead of zinc\n- fix(bot): changelog posted exactly once per version\n- fix(updater): log every install step to updates/install.log\n- feat(bot): URL allowlist — user-facing messages only link official surfaces\n- fix(bot): one downloads card with every platform, no per-release spam",
   "assets": {
-    "macos-arm64": {
-      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.13/Neritium-1.2.13-arm64.dmg",
-      "sha256": "5bdb256eba2ea8f0ea3e02dfa726c2157c72517588b5d3333e72fe25d12ba232",
-      "size": 188100152
-    },
     "android": {
-      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.13/Neritium-1.2.13.apk",
-      "sha256": "c4ed537f7058abed61a2bf72fbda7e213c245f9b84b71aa8c8ad81d7f819ac29",
-      "size": 8130903
+      "url": "https://github.com/Neriumthebestflowereverintheworld/Thisisnotwhatitseemstobesopleasebegonefromherebitchcuziwillsueyourassififindacopyofthisappmf/releases/download/v1.2.15/Neritium-1.2.15.apk",
+      "sha256": "cebe82437a4d88c9225ad572058b4bf127929f716708d16f9309db3a58561e21",
+      "size": 8135115
     },
     "linux-x64": {
-      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.13/Neritium-1.2.13.AppImage",
-      "sha256": "aeb93a7aa02962fa250b0232f7cb0ed5f73914c0470af91e0a56d24a30816ded",
-      "size": 186915778
+      "url": "https://github.com/Neriumthebestflowereverintheworld/Thisisnotwhatitseemstobesopleasebegonefromherebitchcuziwillsueyourassififindacopyofthisappmf/releases/download/v1.2.15/Neritium-1.2.15.AppImage",
+      "sha256": "971d4905665413df56fb49b12c3bfd0dbab477ca1745b43965ef0a617b0cb41c",
+      "size": 186916168
     },
     "linux-x64-deb": {
-      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.13/Neritium-1.2.13.deb",
-      "sha256": "3d67527aea8cc152a966fce7aa9cea1e9f93a6db5b185fb45ad109bbf54b1c04",
-      "size": 140439832
-    },
-    "macos-x64": {
-      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.13/Neritium-1.2.13.dmg",
-      "sha256": "252e9160ed2ad6ce568c1c898056dc67556d7fd68b5e22cfc411342b83b79a92",
-      "size": 191992845
+      "url": "https://github.com/Neriumthebestflowereverintheworld/Thisisnotwhatitseemstobesopleasebegonefromherebitchcuziwillsueyourassififindacopyofthisappmf/releases/download/v1.2.15/Neritium-1.2.15.deb",
+      "sha256": "dec131c5cf4634e58e850cbe297d6c7d7ed9ac29b07741ecb9815d9dd5a1d965",
+      "size": 140440520
     },
     "windows-x64": {
-      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.13/Neritium-Setup-1.2.13.exe",
-      "sha256": "381242163a396892a8c05fd83caaa2be5ff941320bdaf7c7f0c16f53d8bf2d2e",
-      "size": 154669506
+      "url": "https://github.com/Neriumthebestflowereverintheworld/Thisisnotwhatitseemstobesopleasebegonefromherebitchcuziwillsueyourassififindacopyofthisappmf/releases/download/v1.2.15/Neritium-Setup-1.2.15.exe",
+      "sha256": "fede90f32bd2c0375b8de93fcbaafc25c0a27796c650ea930e5b907a732c4a55",
+      "size": 154665329
     }
   }
 }
