@@ -1,12 +1,12 @@
 {
-  "version": "1.2.20",
-  "pub_date": "2026-12-02T17:17:47.887Z",
-  "notes": "Neritium 1.2.20\n\n- fix: silent update install now targets the real install directory and relaunches the new version\n- fix: audio cache integrity and eviction, lower idle CPU/RAM\n- feat: smart shuffle and autoplay-similar\n",
+  "version": "1.2.21",
+  "pub_date": "2026-12-02T18:08:10.984Z",
+  "notes": "Neritium 1.2.21\n\n- fix: update install now runs the silent installer into its real target and relaunches the new version\n- fix: audio cache integrity and eviction, lower idle CPU/RAM\n- feat: smart shuffle and autoplay-similar\n",
   "assets": {
     "windows-x64": {
-      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.20/Neritium-Setup-1.2.20.exe",
-      "sha256": "3d201e69d095da06e8a224860f71c5e1fc9444a866318f7d02b089680d8744de",
-      "size": 151587583
+      "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.21/Neritium-Setup-1.2.21.exe",
+      "sha256": "c13ea6a391028e9d82fa6b28b42cb7ed4f6727c1743babfeecb5d5e7a27697cb",
+      "size": 151594759
     }
   }
 }
