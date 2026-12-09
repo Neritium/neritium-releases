@@ -1,12 +1,12 @@
 {
   "version": "1.2.28",
-  "pub_date": "2026-12-09T22:40:26.100Z",
+  "pub_date": "2026-12-09T22:47:35.785Z",
   "notes": "Neritium 1.2.28\n\n## Changes",
   "assets": {
     "macos-arm64": {
       "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.28/Neritium-1.2.28-arm64.dmg",
-      "sha256": "26405081a0dfc3ddf5c471cad127cc40377fdc88db844ee9d80a30311b2ae182",
-      "size": 185558980
+      "sha256": "2f32542aa6d23731d6e0d74e0616f56d9e4e4efd4e1d9ea630c0ed2f1b0f741a",
+      "size": 185558622
     },
     "ios": {
       "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.28/Neritium-1.2.28-unsigned.ipa",
@@ -30,8 +30,8 @@
     },
     "macos-x64": {
       "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.28/Neritium-1.2.28.dmg",
-      "sha256": "fbd2ee1810cf447aaacb783b87f86e3e728675022003f9febad96d73185d1500",
-      "size": 189433745
+      "sha256": "2cc53c19e9c5ebd5f78ad1463fc1453911f13adf881846d878df0e9038600cf3",
+      "size": 189432996
     },
     "windows-x64": {
       "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.28/Neritium-Setup-1.2.28.exe",
