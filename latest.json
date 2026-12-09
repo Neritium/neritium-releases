@@ -1,7 +1,7 @@
 {
   "version": "1.2.28",
-  "pub_date": "2026-12-09T22:05:12.713Z",
-  "notes": "Neritium 1.2.28\r\n\r\n## Changes",
+  "pub_date": "2026-12-09T22:40:09.022Z",
+  "notes": "Neritium 1.2.28\n\n## Changes",
   "assets": {
     "macos-arm64": {
       "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.28/Neritium-1.2.28-arm64.dmg",
@@ -10,23 +10,23 @@
     },
     "ios": {
       "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.28/Neritium-1.2.28-unsigned.ipa",
-      "sha256": "5a61aed691203415976394f8952a18b6efb7cb126af56835aafd4ee817984e04",
+      "sha256": "8449d2e2ca8b4e1a1c4d4612cf029732817b157979dcfb4454cd8732db0f29de",
       "size": 4795066
     },
     "android": {
       "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.28/Neritium-1.2.28.apk",
-      "sha256": "7c7c645b38e9fc77c52a947208b95dba3adb0dd02a35b5a362bdbc13fb899b44",
+      "sha256": "642a4d0371e87d1fb1ce986a60cc4a16776252debb2c2f81e725587f018f6507",
       "size": 7242613
     },
     "linux-x64": {
       "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.28/Neritium-1.2.28.AppImage",
-      "sha256": "21696c3de77491df015c1ef66407210e125ac51a3c9a28dc5b4ddba77ca3de6e",
-      "size": 184324853
+      "sha256": "180a7f09c130d95471b7859b8a5b8d07dfa2629cea81dd66804622b0710ca861",
+      "size": 184325104
     },
     "linux-x64-deb": {
       "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.28/Neritium-1.2.28.deb",
-      "sha256": "1455f655e2dae5ea9b7261b276e0f3e8b011f56e1b09cd542766c20598d9d884",
-      "size": 137626980
+      "sha256": "7a713283f67d688f1a70907aa1d84f71b7ba19e9d063c02272b010f4f5913c5c",
+      "size": 137627644
     },
     "macos-x64": {
       "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.28/Neritium-1.2.28.dmg",
@@ -35,8 +35,8 @@
     },
     "windows-x64": {
       "url": "https://github.com/Neritium/neritium-releases/releases/download/v1.2.28/Neritium-Setup-1.2.28.exe",
-      "sha256": "da35c61578ad4b67ad6649dd68d79a0b3b7fd37e720f64ae97dd981f5b927152",
-      "size": 152236360
+      "sha256": "bd881a329e17438f77de50fb96c9d82c887c05648b93779d03c697c2cdb744e1",
+      "size": 152236144
     }
   }
 }
